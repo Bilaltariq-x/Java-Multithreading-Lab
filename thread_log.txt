@@ -1,0 +1,24 @@
+Dec 01, 2026 10:05:17 AM javaLab.ThreadLogger main
+INFO: Main thread started.
+Dec 01, 2026 10:05:17 AM javaLab.ThreadLogger lambda$0
+INFO: Thread 1 started.
+Dec 01, 2026 10:05:17 AM javaLab.ThreadLogger lambda$1
+INFO: Thread 2 started.
+Dec 01, 2026 10:05:17 AM javaLab.ThreadLogger lambda$1
+INFO: Thread 2 finished.
+Dec 01, 2026 10:05:18 AM javaLab.ThreadLogger lambda$0
+INFO: Thread 1 finished.
+Dec 01, 2026 10:05:18 AM javaLab.ThreadLogger main
+INFO: Main thread finished.
+Dec 01, 2026 10:05:33 AM javaLab.ThreadLogger main
+INFO: Main thread started.
+Dec 01, 2026 10:05:34 AM javaLab.ThreadLogger lambda$1
+INFO: Thread 2 started.
+Dec 01, 2026 10:05:34 AM javaLab.ThreadLogger lambda$0
+INFO: Thread 1 started.
+Dec 01, 2026 10:05:34 AM javaLab.ThreadLogger lambda$1
+INFO: Thread 2 finished.
+Dec 01, 2026 10:05:35 AM javaLab.ThreadLogger lambda$0
+INFO: Thread 1 finished.
+Dec 01, 2026 10:05:35 AM javaLab.ThreadLogger main
+INFO: Main thread finished.
