@@ -18,7 +18,7 @@ class CalculationThread extends Thread {
             i++;
         }
 
-        System.out.println("Calculation thread stopped.");
+        System.out.println("Calculation thread stopped oh noo.");
     }
 
     public void stopThread() {
